@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    color: #000000;
+}
+
+/* Cabeçalho */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ddd;
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 10;
+}
+
+.logo img {
+    height: 25px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    max-width: 600px;
+    margin: 0 20px;
+}
+
+.search input {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 20px 0 0 20px;
+    outline: none;
+}
+
+.search button {
+    border: 1px solid #ccc;
+    border-left: none;
+    padding: 8px 15px;
+    background-color: #f8f8f8;
+    border-radius: 0 20px 20px 0;
+    cursor: pointer;
+}
+
+.user-section {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.user-section .icons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.user-section .icons span {
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.user-section .icons span:hover {
+    transform: scale(1.2);
+}
+
+.avatar img {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* Menu lateral */
+aside {
+    position: fixed;
+    top: 100px;
+    left: 0;
+    width: 220px;
+    height: calc(100vh - 80px);
+    overflow-y: auto;
+    border-right: 1px solid #ddd;
+    background-color: white;
+}
+
+nav li {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+nav li:hover {
+    background-color: #f2f2f2;
+}
+
+nav svg {
+    width: 22px;
+    height: 22px;
+    color #000;
+}
+
+/* Conteudo principal */
+main {
+    margin-left: 240px;
+    padding: 20px;
+}
+
+.videos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); 
+    gap: 60px 20px; 
+    padding: 20px 40px; 
+    justify-items: start; 
+}
+
+.card {
+    width: 100%;
+    max-width: 400px; 
+    cursor: pointer;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin-top: 10px;
+    font-size: 16px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #606060;
+    mar
